@@ -2,4 +2,8 @@ node_modules/
 .env
 uploads/
 *.log
-.DS_Store
+.DS_Store__pycache__/ 
+*.pyc 
+node_modules/ 
+.env 
+*.db 
